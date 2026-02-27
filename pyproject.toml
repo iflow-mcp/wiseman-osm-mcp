@@ -1,14 +1,17 @@
 [project]
-name = "mcp-osm"
+name = "iflow-mcp_wiseman-osm-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "mcp[cli]>=1.3.0",
-    "psycopg2>=2.9.10",
+    "psycopg2-binary>=2.9.10",
     "flask>=3.1.0",
 ]
 
 [project.optional-dependencies]
 dev = ["coverage>=6.0.0"]
+
+[project.scripts]
+iflow-mcp_wiseman-osm-mcp = "mcp_osm.__main__:main"

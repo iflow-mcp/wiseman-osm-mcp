@@ -2,7 +2,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="mcp-osm",
+    name="iflow-mcp_wiseman-osm-mcp",
     version="0.1.0",
     description="MCP server with OpenStreetMap integration",
     author="Your Name",
@@ -17,8 +17,8 @@ setup(
     # Define dependencies
     install_requires=[
         "flask>=3.1.0",
-        "psycopg2>=2.9.10",
+        "psycopg2-binary>=2.9.10",
         "fastmcp",
     ],
     python_requires=">=3.7",
-) 
+)
